@@ -6,3 +6,9 @@
 
 # Local folders
 .gitiqnore/
+
+postman
+.postman
+.agents
+skills-lock.json
+opencode.json
